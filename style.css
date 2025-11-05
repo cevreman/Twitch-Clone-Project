@@ -1,0 +1,714 @@
+ul {
+    list-style-type: none;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+li {
+    display: block;
+    text-decoration: none;
+    margin-top: 10px;
+}
+
+.switch {
+    position: relative;
+    display: inline-block;
+    width: 35px;
+    height: 20px;
+}
+
+.switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+body {
+    background-color: #F7F7F8 !important;
+}
+.cerez{
+    background-color: #5c16c5;
+    position: fixed;
+    bottom: 0px;
+    font-size: 20px;
+    right: 0px;
+    width: 100%;
+    height: 65px;
+    z-index: 100;
+    border-radius: 3px;
+    color: white;
+}
+.kaydol_cerez{
+    float: right;
+    background-color: white;
+    border-radius: 5px;
+    border: 0px solid black;
+    font-size: 14px;
+    font-weight: bold;
+}
+.slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: transparent;
+    border: 1px solid black;
+    -webkit-transition: .4s;
+    transition: .4s;
+}
+
+.slider:before {
+    position: absolute;
+    content: "";
+    height: 15px;
+    width: 15px;
+    left: 2px;
+    bottom: 2px;
+    background-color: black;
+    -webkit-transition: .4s;
+    transition: .4s;
+}
+
+input:checked + .slider {
+    background-color: #A970FF;
+}
+
+input:focus + .slider {
+    box-shadow: 0 0 1px #2196F3;
+}
+
+input:checked + .slider:before {
+    -webkit-transform: translateX(26px);
+    -ms-transform: translateX(26px);
+    transform: translateX(14px);
+}
+
+/* Rounded sliders */
+.slider.round {
+    border-radius: 34px;
+}
+
+.slider.round:before {
+    border-radius: 50%;
+}
+
+.vert-middle {
+    vertical-align: middle;
+}
+
+.mt-50 {
+    margin-top: 150px;
+}
+
+.nav-bg {
+    background-color: white;
+    width: 100%;
+
+}
+
+.nav-h2 {
+    font-size: 18px;
+    letter-spacing: 1px;
+}
+
+.menu {
+    background-color: transparent;
+    border: 0px;
+    cursor: pointer;
+}
+
+.menu:hover {
+    background-color: #DEDEDF;
+    border-radius: 5px;
+
+}
+
+.person_ac {
+    width: 200px;
+    font-size: 15px;
+    text-align: left;
+    display: none;
+    position: absolute;
+    right: 20px;
+    border-radius: 5px;
+    background-color: white;
+    text-decoration: none;
+    box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+}
+
+.person_lang {
+    font-size: 15px;
+}
+
+.arrow_right {
+    float: right;
+}
+
+.menu_ac {
+    z-index: 10;
+    font-size: 15px;
+    text-align: left;
+    display: none;
+    position: absolute;
+    left: 160px;
+    border-radius: 5px;
+    background-color: white;
+    text-decoration: none;
+    box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+}
+
+.menu_baslik {
+    font-weight: 600;
+    color: #53535F;
+}
+
+.search {
+    width: 20%;
+    background-color: rgba(0, 0, 0, 0.1);
+    border: none;
+    border-top-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+}
+
+.search-btn {
+    background-color: rgba(0, 0, 0, 0.05) !important;
+    border: 0px;
+    height: 90%;
+    border-top-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+}
+
+.crown {
+    background-color: transparent;
+    border: 0px;
+    border-radius: 5px;
+}
+
+.oturum {
+    color: black;
+    font-weight: 600;
+    border: none;
+    background-color: #E5E5E5;
+    padding: 0px 10px;
+    font-size: 13px;
+    border-radius: 5px;
+}
+
+.kayit {
+    border: none;
+    font-size: 13px;
+    color: white;
+    background-color: #772CE8;
+    padding: 0px 10px;
+}
+
+.person {
+    background-color: transparent;
+    border: none;
+}
+
+.sidebar {
+    position: relative;
+    z-index: 3 !important;
+    height: 100vh;
+    width: 13%;
+    background-color: #EFEFF1;
+    display: block;
+}
+
+.side-center {
+    position: relative;
+    float: right;
+    background-color: #F7F7F8;
+    height: 100vh;
+    width: 87%;
+}
+
+@media screen and (max-width: 2200px) {
+    .div6 {
+        display: none !important;
+    }
+}
+
+@media screen and (max-width: 1850px) {
+    .div5 {
+        display: none !important;
+    }
+}
+
+@media screen and (max-width: 1510px) {
+    .div4 {
+        display: none !important;
+    }
+}
+
+@media screen and (max-width: 1130px) {
+    .div3 {
+        display: none !important;
+    }
+}
+
+@media screen and (max-width: 800px) {
+    .div2 {
+        width: 48%;
+    }
+
+    .div1 {
+        width: 48%;
+    }
+}
+
+@media screen and (max-width: 1500px) {
+    .sidebar {
+        width: 4vh;
+    }
+
+    .oneri_name {
+        display: none !important;
+    }
+
+    .number {
+        display: none !important;
+    }
+
+    .oneri {
+        display: none !important;
+    }
+
+    .camera {
+        display: block !important;
+    }
+}
+
+@media screen and (max-width: 1500px) {
+    .sidebar {
+        width: 4vh;
+    }
+}
+
+@media screen and (max-width: 700px) {
+    .search {
+        display: none;
+    }
+
+    .search-btn {
+        background-color: transparent !important;
+    }
+
+    .menu {
+        margin-left: 0rem !important;
+    }
+}
+@media screen and (max-width: 700px) {
+ .line-1 {
+
+    width: 30%  !important;
+
+}
+
+.line-2 {
+
+    width: 30% !important;
+
+}
+
+.line-btn {
+
+    width: 35% !important;
+
+}
+
+}
+
+.menu {
+    margin-left: 1.5rem;
+}
+
+.img_clr {
+    background-color: tomato;
+    position: relative;
+}
+
+.img_clr2 {
+    background-color: cyan;
+    position: relative;
+}
+
+.img_clr3 {
+    background-color: fuchsia;
+    position: relative;
+}
+
+.img_clr4 {
+    background-color: darkblue;
+    position: relative;
+}
+
+.canli {
+    position: absolute;
+    z-index: 1 !important;
+    background-color: red;
+    border-radius: 4px;
+    text-transform: uppercase;
+    font-size: 14px;
+    font-weight: bold;
+    top: 10px;
+    left: 10px;
+    color: white;
+    padding: 2px 4px;
+}
+
+.izleyici {
+    bottom: 10px;
+    left: 10px;
+    background: rgba(0, 0, 0, 0.7);
+    color: white;
+    padding: 3px 5px;
+    font-size: 14px;
+    font-weight: 600;
+    position: absolute;
+    z-index: 1 !important;
+}
+
+.hover_img {
+    position: relative;
+}
+
+.hover_img:hover {
+    bottom: 5px;
+    left: 5px;
+
+}
+
+.daralt {
+    background-color: transparent;
+    border: 0px solid black;
+    float: right;
+    font-size: 20px;
+    padding: 3px 5px;
+    border-radius: 3px;
+}
+
+.daralt:hover {
+    background-color: #bfbfbf;
+}
+
+.tooltiptext {
+    visibility: hidden;
+    width: 60px;
+    font-size: 14px;
+    background-color: black;
+    color: #fff;
+    text-align: center;
+    border-radius: 6px;
+    padding: 5px 0;
+    position: absolute;
+    z-index: 1;
+    top: 25px;
+    left: 101%;
+}
+
+.tooltiptext::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    right: 100%;
+    margin-top: -5px;
+    border-width: 5px;
+    border-style: solid;
+    border-color: transparent black transparent transparent;
+}
+
+.daralt:hover .tooltiptext {
+    visibility: visible;
+}
+
+.tooltips:hover {
+    cursor: pointer;
+    background-color: #e3e3e3;
+
+}
+
+.tool2 {
+    visibility: hidden;
+    width: 45%;
+    font-size: 14px;
+    background-color: white;
+    color: black;
+    text-align: center;
+    border-radius: 6px;
+    padding: 5px 3px;
+    position: absolute;
+    z-index: 10 ;
+    display: inline-block;
+    left: 103%;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+}
+
+.tool2::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    right: 100%;
+    margin-top: -5px;
+    border-width: 5px;
+    border-style: solid;
+    border-color: transparent white transparent transparent;
+}
+
+.tooltips:hover .tool2 {
+    visibility: visible;
+}
+
+.tool3 {
+    visibility: hidden;
+    width: 45%;
+    font-size: 14px;
+    background-color: black;
+    color: #fff;
+    text-align: center;
+    border-radius: 6px;
+    padding: 5px 3px;
+    position: absolute;
+    z-index: 10;
+    display: inline-block;
+    left: 103%;
+}
+
+.tool3::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    right: 100%;
+    margin-top: -5px;
+    border-width: 5px;
+    border-style: solid;
+    border-color: transparent black transparent transparent;
+}
+
+.tooltips:hover .tool3 {
+    visibility: visible;
+}
+
+.camera {
+    background-color: transparent;
+    border: 0px solid black;
+    font-size: 20px;
+    display: none;
+    padding: 5px 15px;
+}
+
+.genislet {
+    display: none;
+    background-color: transparent;
+    border: 0px solid black;
+    font-size: 20px;
+    padding: 5px 15px;
+}
+
+.camera:hover {
+    background-color: #bfbfbf;
+}
+
+.genislet:hover {
+    background-color: #bfbfbf;
+}
+
+.oneri {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.oneri > i {
+    margin-right: 15px;
+    font-size: 20px;
+    float: right;
+}
+
+.sidebar-img {
+    height: 30px;
+    width: 30px;
+    border-radius: 50px;
+    vertical-align: baseline;
+}
+
+.oneri_name {
+    display: inline-block;
+}
+
+.name {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.game {
+    font-size: 13px;
+}
+
+.number {
+    margin-top: 8px;
+}
+
+.red-dot {
+    height: 7px;
+    width: 7px;
+    background-color: red;
+    border-radius: 50px;
+    display: inline-block;
+    vertical-align: middle;
+    margin-right: 4px;
+}
+
+.sidebar > div > p {
+    display: inline-block;
+}
+
+
+.gameplay {
+    display: inline-block;
+    cursor: pointer;
+}
+
+.gameplay-img {
+    display: inline-block;
+    vertical-align: top;
+}
+
+.gameplay-img > img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50px;
+}
+
+.gameplay-desc {
+    display: inline-block;
+}
+
+.head_desc {
+    font-size: 14px;
+}
+
+.name_desc {
+    font-size: 13px;
+    color: #53535F;
+    cursor: pointer;
+}
+
+.name_desc:hover {
+    color: #7B52E8;
+}
+
+.game_desc {
+    cursor: pointer;
+    font-size: 13px;
+    color: #53535F;
+}
+
+.game_desc:hover {
+    color: #7B52E8;
+}
+
+.lang_desc {
+    font-size: 12px;
+    border: none;
+    padding: 5px 15px;
+    border-radius: 50px;
+    cursor: pointer;
+}
+
+.lang_desc:hover {
+    color: black;
+    background-color: #DEDEDF;
+    font-size: 12px;
+    border: none;
+    padding: 5px 15px;
+    border-radius: 50px;
+}
+
+.line-1 {
+    border: 0.1px solid #ededed;
+    display: inline-block;
+    height: 1px;
+    width: 43%;
+
+}
+
+.line-2 {
+    border: 1px solid #ededed;
+    display: inline-block;
+    height: 1px;
+    width: 43%;
+
+}
+
+.line-btn {
+    display: inline-block;
+    vertical-align: sub;
+    width: 10%;
+    text-align: center;
+    font-size: 13px;
+    color: #5c16c5;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.daha_fazla {
+    color: #5c16c5;
+    font-size: 20px;
+    vertical-align: sub;
+}
+
+.line-btn:hover {
+    background-color: #DEDEDF;
+}
+
+.category {
+    color: #5c16c5;
+    cursor: pointer;
+
+}
+
+.category:hover {
+    text-decoration: underline;
+
+}
+
+.game {
+    font-size: 14px;
+    color: black;
+    cursor: pointer;
+}
+
+.game:hover {
+    color: #7B52E8;
+}
+
+.game_izleyici {
+    cursor: pointer;
+    color: #53535F;
+    font-size: 13px;
+}
+
+.game_izleyici:hover {
+    color: #7B52E8;
+}
+
+
+.game_lang {
+    font-size: 12px;
+    border: none;
+    padding: 5px 15px;
+    border-radius: 50px;
+    cursor: pointer;
+}
+
+.game_lang:hover {
+    color: black;
+    background-color: #DEDEDF;
+    font-size: 12px;
+    border: none;
+    padding: 5px 15px;
+    border-radius: 50px;
+}
